@@ -252,7 +252,7 @@ Príklad: Ak starší predpis, ktorý nebol novelizovaný, priznáva určité op
 
 Ustanovenie § 19 obsahuje zrušovacie ustanovenia, ktorými sa ku dňu účinnosti zákona odstránili predpisy nahradené novou úpravou.
 
-Zrušil sa zákon č. 540/1990 Zb. o Generálnom inšpektorovi ozbrojených síl Českej a Slovenskej Federatívnej republiky (bod 1), ktorý bol pozostatkom federálnej úpravy, a zákon Národnej rady Slovenskej republiky č. 3/1993 Z. z. o zriadení Armády Slovenskej republiky v znení predpisov uvedených v bode 2 vrátane nálezu Ústavného súdu Slovenskej republiky č. 4/1997 Z. z. Tento zákon bol do vtedy základným predpisom ozbrojenej moci štátu; jeho úlohu prevzal komentovaný zákon. Kontinuitu s Armádou Slovenskej republiky zabezpečuje prechodné ustanovenie § 18, najmä jeho odsek 8.
+Zrušil sa zákon č. 540/1990 Zb. o Generálnom inšpektorovi ozbrojených síl Českej a Slovenskej Federatívnej republiky (bod 1), ktorý bol pozostatkom federálnej úpravy, a zákon Národnej rady Slovenskej republiky č. 3/1993 Z. z. o zriadení Armády Slovenskej republiky v znení predpisov uvedených v bode 2 vrátane nálezu Ústavného súdu Slovenskej republiky č. 4/1997 Z. z. Tento zákon bol dovtedy základným predpisom ozbrojenej moci štátu; jeho úlohu prevzal komentovaný zákon. Kontinuitu s Armádou Slovenskej republiky zabezpečuje prechodné ustanovenie § 18, najmä jeho odsek 8.
 
 Bod 3 zrušil § 1 ods. 4 zákona Národnej rady Slovenskej republiky č. 16/1993 Z. z. o Kancelárii prezidenta Slovenskej republiky; úprava vojenských útvarov pri prezidentovi sa presunula do § 2 ods. 6 a § 5 komentovaného zákona. Bod 4 zrušil § 175 až 178 zákona č. 370/1997 Z. z. o vojenskej službe.
 
